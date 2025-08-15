@@ -1,0 +1,61 @@
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Art Gallery | Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="wrapper">
+        <nav>
+            <div class="header">
+                <h1>Art Gallery</h1>
+            </div>
+            <ul class="options">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><button id="theme-toggle">Dark</button></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <main>
+            <div class="section1">
+                <div class="artwork1">
+                    <img class="art" src="images/img1.jpg" alt="Sunflower Field" height="350">
+                    <div class="desc">
+                        <h2>Sunflower Field</h2>
+                        <p>Artist: Van Gough</p>
+                        <p>Price: $100M</p>
+                    </div>
+                </div>
+                <div class="artwork2">
+                    <img class="art" src="images/img2.jpg" alt="Starry Clouds" height="350">
+                    <div class="desc">
+                        <h2>Starry Clouds</h2>
+                        <p>Artist: Van Gough</p>
+                        <p>Price: $90M</p>
+                    </div>
+                </div>
+                <div class="artwork3">
+                    <img class="art" src="images/img3.jpg" alt="Starry Hogwarts" height="350">
+                    <div class="desc">
+                        <h2>Starry Hogwarts</h2>
+                        <p>Artist: Van Gough</p>
+                        <p>Price: $112M</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script>
+        const themeToggle = document.getElementById('theme-toggle');
+        themeToggle.addEventListener('click', () => {
+            document.body.classList.toggle('dark-theme');
+            themeToggle.textContent = document.body.classList.contains('dark-theme') ? 'Light' : 'Dark';
+        });
+    </script>
+</body>
+
+</html>
